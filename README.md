@@ -1,3 +1,4 @@
+<p align="center">
 <a href="#代表项目">
   <picture>
     <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/window-night-mobile.svg">
@@ -6,11 +7,12 @@
     <img src="./assets/window-day.svg" width="100%" alt="我是团仔，AI 产品经理。个人网站筹备中，点这里看代表项目。">
   </picture>
 </a>
+</p>
 
 我是**团仔**，一名 AI 产品经理。我做创作工具和模型评测，也写文章、拍短片。<br>
 拿到一个需求，我常问自己两件事。**哪些选择该留给人？怎么判断 AI 做对了？**
 
-**欢迎交流 AI 产品经理岗位与项目合作**　[公开留言](https://github.com/tuanzaai/tuanzaai/issues/new) · [代表项目](#代表项目) · [文章与工具](#文章与工具)
+[代表项目](#代表项目)　[文章与工具](#文章与工具)　[**招聘合作 · 公开留言**](https://github.com/tuanzaai/tuanzaai/issues/new)
 
 ## 代表项目
 
@@ -76,4 +78,4 @@
 
 ---
 
-**招聘与合作**　如果你在做 AI 创作工具、模型评测或 Agent 产品，欢迎[留一条公开消息](https://github.com/tuanzaai/tuanzaai/issues/new)，附上公开的岗位或项目链接。请勿在公开留言里填写私人联系方式。
+**招聘与合作**　欢迎交流 AI 产品经理岗位，尤其是创作工具、模型评测和 Agent 应用。也欢迎带着具体项目来聊。可以[在这里公开留言](https://github.com/tuanzaai/tuanzaai/issues/new)，附上岗位或项目链接。请勿填写私人联系方式。
