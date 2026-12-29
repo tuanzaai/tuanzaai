@@ -1,18 +1,20 @@
 <p align="center">
 <a href="#代表项目">
   <picture>
-    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/window-night-mobile.svg">
-    <source media="(max-width: 620px)" srcset="./assets/window-day-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/window-night.svg">
-    <img src="./assets/window-day.svg" width="100%" alt="我是团仔，AI 产品经理。个人网站筹备中，点这里看代表项目。">
+    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/cover-night-mobile.svg">
+    <source media="(max-width: 620px)" srcset="./assets/cover-day-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-night.svg">
+    <img src="./assets/cover-day.svg" width="100%" alt="陈团炜（团仔）· AI 产品经理。个人网站筹备中，点这里看代表项目。">
   </picture>
 </a>
 </p>
 
-我是**团仔**，一名 AI 产品经理。我做创作工具和模型评测，也写文章、拍短片。<br>
-拿到一个需求，我常问自己两件事。**哪些选择该留给人？怎么判断 AI 做对了？**
+**陈团炜（团仔）· AI 产品经理**　欢迎交流岗位与项目合作。
 
-[代表项目](#代表项目)　[文章与工具](#文章与工具)　[**招聘合作 · 公开留言**](https://github.com/tuanzaai/tuanzaai/issues/new)
+我做 AI 创作工具和模型评测，也写文章、拍短片。拿到一个需求，我常问自己两件事。<br>
+**哪些选择该留给人？怎么判断 AI 做对了？**
+
+[代表项目](#代表项目)　[文章与工具](#文章与工具)　[**公开留言**](https://github.com/tuanzaai/tuanzaai/issues/new)
 
 ## 代表项目
 
