@@ -1,6 +1,10 @@
 <p align="center">
 <a href="#代表项目">
   <picture>
+    <source media="(max-width: 659px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 959px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/still-desk-night-mobile.svg">
+    <source media="(max-width: 659px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="./assets/still-desk-day-mobile.svg">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/still-desk-night.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-desk-day.svg">
     <source media="(max-width: 659px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 959px) and (prefers-color-scheme: dark)" srcset="./assets/desk-night-mobile.svg">
     <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/desk-day-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-night.svg">
@@ -21,6 +25,8 @@
 
 <a href="https://github.com/tuanzaai/hydrogen-feasibility-report-docs/blob/main/ITERATIONS.md#第六章失败之后">
   <picture>
+    <source media="(max-width: 659px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="./assets/still-report-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-report.svg">
     <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/report-mobile.svg">
     <img src="./assets/report.svg" width="100%" alt="本机测试示意。第六章重试后通过结构校验，其余八章保持不变。点击看复盘。">
   </picture>
@@ -48,6 +54,8 @@
 <summary>我只想把这三色发给设计师</summary>
 
 <picture>
+  <source media="(max-width: 659px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="./assets/still-palette-picked-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-palette-picked.svg">
   <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/palette-picked-mobile.svg">
   <img src="./assets/palette-picked.svg" width="100%" alt="选中第 2、4、6 色，仅导出蓝、黄、橙红，保留原顺序。">
 </picture>
@@ -59,6 +67,8 @@
 <summary>我想存下整套配色</summary>
 
 <picture>
+  <source media="(max-width: 659px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="./assets/still-palette-full-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-palette-full.svg">
   <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/palette-full-mobile.svg">
   <img src="./assets/palette-full.svg" width="100%" alt="选中第 2、4、6 色，仍导出完整八色。">
 </picture>
@@ -74,6 +84,8 @@
 **鼓点再密一点，这句吉他能留下吗？** 我把编辑范围拆成时间和乐器。圈出第 5、6 小节，只改鼓轨，让两版配乐从同一拍开始试听。
 
 <picture>
+  <source media="(max-width: 659px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="./assets/still-sampler-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-sampler.svg">
   <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/sampler-mobile.svg">
   <img src="./assets/sampler.svg" width="100%" alt="无声示意。八小节里，黄色尖角标出第 5、6 小节新增的鼓点。吉他与贝斯不变。">
 </picture>
@@ -97,6 +109,8 @@
 <p>
 <a href="https://github.com/tuanzaai/tuanzaai/issues/new">
   <picture>
+    <source media="(max-width: 659px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="./assets/still-letter-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-letter.svg">
     <source media="(max-width: 659px), (min-width: 768px) and (max-width: 959px)" srcset="./assets/letter-mobile.svg">
     <img src="./assets/letter.svg" width="100%" alt="欢迎聊 AI 产品经理岗位与项目合作。点击在 GitHub 公开留言。">
   </picture>
